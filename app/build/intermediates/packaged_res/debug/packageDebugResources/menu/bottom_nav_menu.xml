@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/mandiFragment"
+        android:icon="@drawable/ic_mandi"
+        android:title="Mandi" />
+
+    <item
+        android:id="@+id/recipeFragment"
+        android:icon="@drawable/ic_recipe"
+        android:title="Recipes" />
+
+    <item
+        android:id="@+id/healthFragment"
+        android:icon="@drawable/ic_health"
+        android:title="Health" />
+
+    <item
+        android:id="@+id/directBuyFragment"
+        android:icon="@drawable/ic_buy"
+        android:title="Buy" />
+
+</menu>

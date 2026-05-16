@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+    <!-- Foxtail millet - golden yellow -->
+    <path android:fillColor="#DAA520"
+        android:pathData="M28,6 C26,10 22,12 20,16 C18,20 19,26 22,30 C24,33 26,36 28,44 C30,36 32,33 34,30 C37,26 38,20 36,16 C34,12 30,10 28,6Z" />
+    <path android:fillColor="#FFD700"
+        android:pathData="M28,10 C27,13 24,15 23,18 C22,22 23,27 25,30 C26,32 27,35 28,40 C29,35 30,32 31,30 C33,27 34,22 33,18 C32,15 29,13 28,10Z" />
+    <path android:fillColor="#556B2F" android:strokeColor="#556B2F" android:strokeWidth="2"
+        android:pathData="M28,44 L28,52" />
+</vector>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.SiriDhanyaHub" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_earthy</item>
+        <item name="colorPrimaryVariant">@color/primary_earthy_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/card_recipe</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/bg_light</item>
+        <item name="android:windowBackground">@color/bg_light</item>
+        <item name="android:statusBarColor">@color/primary_earthy_dark</item>
+        <item name="android:navigationBarColor">@color/white</item>
+    </style>
+
+    <style name="Theme.SiriDhanyaHub.Splash" parent="Theme.SiriDhanyaHub">
+        <item name="android:windowBackground">@color/bg_earthy</item>
+        <item name="android:statusBarColor">@color/bg_earthy</item>
+    </style>
+
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Earthy Palette -->
+    <color name="primary_earthy">#8B6914</color>
+    <color name="primary_earthy_dark">#6B4F0F</color>
+    <color name="primary_earthy_light">#C4A44A</color>
+
+    <!-- Backgrounds -->
+    <color name="bg_light">#FFF8F0</color>
+    <color name="bg_earthy">#F5E6C8</color>
+    <color name="bg_impact">#FFF3E0</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Card Colors -->
+    <color name="card_mandi">#5D4037</color>
+    <color name="card_recipe">#6B8E23</color>
+    <color name="card_health">#2E7D32</color>
+    <color name="card_buy">#BF360C</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#3E2723</color>
+    <color name="text_primary_dark">#3E2723</color>
+    <color name="text_secondary">#795548</color>
+    <color name="text_secondary_dark">#5D4037</color>
+    <color name="text_hint">#BCAAA4</color>
+
+    <!-- Utility -->
+    <color name="divider">#E0D5C5</color>
+    <color name="price_up">#2E7D32</color>
+    <color name="price_down">#C62828</color>
+
+    <!-- Navigation -->
+    <color name="nav_selected">#8B6914</color>
+    <color name="nav_unselected">#BCAAA4</color>
+</resources>

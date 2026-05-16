@@ -1,0 +1,57 @@
+com.siridhanya.hub.app-jetified-lifecycle-process-2.8.2-0 C:\Users\chars\.gradle\caches\transforms-3\0254d46b933030c9cae5e9210497ab92\transformed\jetified-lifecycle-process-2.8.2\res
+com.siridhanya.hub.app-jetified-customview-poolingcontainer-1.0.0-1 C:\Users\chars\.gradle\caches\transforms-3\02ad71da0195eb7c5e23cde32ec8378d\transformed\jetified-customview-poolingcontainer-1.0.0\res
+com.siridhanya.hub.app-lifecycle-livedata-core-2.8.2-2 C:\Users\chars\.gradle\caches\transforms-3\060eeea5a2ed7eb75c7fa8954dfbf1d3\transformed\lifecycle-livedata-core-2.8.2\res
+com.siridhanya.hub.app-transition-1.5.0-3 C:\Users\chars\.gradle\caches\transforms-3\08ec39cfdbd1a8c53cfdae2270beb9d8\transformed\transition-1.5.0\res
+com.siridhanya.hub.app-jetified-savedstate-1.2.1-4 C:\Users\chars\.gradle\caches\transforms-3\0a83e8bbecfb02304033e3c3ba1ef670\transformed\jetified-savedstate-1.2.1\res
+com.siridhanya.hub.app-jetified-fragment-ktx-1.6.2-5 C:\Users\chars\.gradle\caches\transforms-3\11a178a906cf0efa093169b113d381e9\transformed\jetified-fragment-ktx-1.6.2\res
+com.siridhanya.hub.app-constraintlayout-2.1.4-6 C:\Users\chars\.gradle\caches\transforms-3\19e4d56b900c836088d6614ff9fb5cbe\transformed\constraintlayout-2.1.4\res
+com.siridhanya.hub.app-jetified-lifecycle-runtime-release-7 C:\Users\chars\.gradle\caches\transforms-3\237617fee83a93523fe5c25279db190e\transformed\jetified-lifecycle-runtime-release\res
+com.siridhanya.hub.app-jetified-annotation-experimental-1.4.0-8 C:\Users\chars\.gradle\caches\transforms-3\25fa2552044a8943e593427682e20f36\transformed\jetified-annotation-experimental-1.4.0\res
+com.siridhanya.hub.app-jetified-savedstate-ktx-1.2.1-9 C:\Users\chars\.gradle\caches\transforms-3\34a7d2fe7a69645656ebd1818019fe66\transformed\jetified-savedstate-ktx-1.2.1\res
+com.siridhanya.hub.app-navigation-ui-ktx-2.7.7-10 C:\Users\chars\.gradle\caches\transforms-3\34cf9da864d2a3f8bb94ecffdf9f79ee\transformed\navigation-ui-ktx-2.7.7\res
+com.siridhanya.hub.app-core-1.13.1-11 C:\Users\chars\.gradle\caches\transforms-3\37ca788e78a1cf4839e4b536a6fa36c0\transformed\core-1.13.1\res
+com.siridhanya.hub.app-recyclerview-1.3.2-12 C:\Users\chars\.gradle\caches\transforms-3\4043a6a3267816143aa7edf930cd13c9\transformed\recyclerview-1.3.2\res
+com.siridhanya.hub.app-jetified-profileinstaller-1.3.1-13 C:\Users\chars\.gradle\caches\transforms-3\4475656bc34501afed4e4e9708a88540\transformed\jetified-profileinstaller-1.3.1\res
+com.siridhanya.hub.app-jetified-lifecycle-viewmodel-savedstate-2.8.2-14 C:\Users\chars\.gradle\caches\transforms-3\4b6d75bc79fe2c6fdb0d982e4501d80d\transformed\jetified-lifecycle-viewmodel-savedstate-2.8.2\res
+com.siridhanya.hub.app-fragment-1.6.2-15 C:\Users\chars\.gradle\caches\transforms-3\4f94a4e7b56a73d429b25ecd697c0f73\transformed\fragment-1.6.2\res
+com.siridhanya.hub.app-jetified-startup-runtime-1.1.1-16 C:\Users\chars\.gradle\caches\transforms-3\5415686951c7620986df5c93332c5b90\transformed\jetified-startup-runtime-1.1.1\res
+com.siridhanya.hub.app-sqlite-2.4.0-17 C:\Users\chars\.gradle\caches\transforms-3\57526de86ba414da261115d4ca15dcb0\transformed\sqlite-2.4.0\res
+com.siridhanya.hub.app-sqlite-framework-2.4.0-18 C:\Users\chars\.gradle\caches\transforms-3\678e399ac9113b3760a3df5569fd4f54\transformed\sqlite-framework-2.4.0\res
+com.siridhanya.hub.app-jetified-emoji2-1.3.0-19 C:\Users\chars\.gradle\caches\transforms-3\6f51381d4bf47da62a8c421f97721c5f\transformed\jetified-emoji2-1.3.0\res
+com.siridhanya.hub.app-jetified-window-1.0.0-20 C:\Users\chars\.gradle\caches\transforms-3\74a5c45db80fd5939b1ef317621dddff\transformed\jetified-window-1.0.0\res
+com.siridhanya.hub.app-jetified-room-ktx-2.6.1-21 C:\Users\chars\.gradle\caches\transforms-3\81f81bd5d7cc49b52ef2ab2ddadb2551\transformed\jetified-room-ktx-2.6.1\res
+com.siridhanya.hub.app-drawerlayout-1.1.1-22 C:\Users\chars\.gradle\caches\transforms-3\8231c4a573272322a34b3edaff6bad0c\transformed\drawerlayout-1.1.1\res
+com.siridhanya.hub.app-jetified-appcompat-resources-1.7.0-23 C:\Users\chars\.gradle\caches\transforms-3\83cde859b02303e3ec98da86651ad322\transformed\jetified-appcompat-resources-1.7.0\res
+com.siridhanya.hub.app-navigation-fragment-2.7.7-24 C:\Users\chars\.gradle\caches\transforms-3\8445adbcee76729b6d64851cd9b53207\transformed\navigation-fragment-2.7.7\res
+com.siridhanya.hub.app-jetified-core-ktx-1.13.1-25 C:\Users\chars\.gradle\caches\transforms-3\87cc1666e6b2d468a3e4239df5239a1c\transformed\jetified-core-ktx-1.13.1\res
+com.siridhanya.hub.app-cardview-1.0.0-26 C:\Users\chars\.gradle\caches\transforms-3\8f5aeeff93271f93563d5fca6e888174\transformed\cardview-1.0.0\res
+com.siridhanya.hub.app-room-runtime-2.6.1-27 C:\Users\chars\.gradle\caches\transforms-3\94b4cc6cbed8f07ec1125021d9d890f8\transformed\room-runtime-2.6.1\res
+com.siridhanya.hub.app-core-runtime-2.2.0-28 C:\Users\chars\.gradle\caches\transforms-3\966f6d0aafb97893c76a81cd44a55e1b\transformed\core-runtime-2.2.0\res
+com.siridhanya.hub.app-navigation-ui-2.7.7-29 C:\Users\chars\.gradle\caches\transforms-3\99dbf2f4449eb740fbe844fafd093092\transformed\navigation-ui-2.7.7\res
+com.siridhanya.hub.app-navigation-fragment-ktx-2.7.7-30 C:\Users\chars\.gradle\caches\transforms-3\a081a54dda37ae26db2e02c2c75ef54d\transformed\navigation-fragment-ktx-2.7.7\res
+com.siridhanya.hub.app-jetified-lifecycle-livedata-ktx-2.8.2-31 C:\Users\chars\.gradle\caches\transforms-3\a942100736adf6852f9ad83a1746c162\transformed\jetified-lifecycle-livedata-ktx-2.8.2\res
+com.siridhanya.hub.app-jetified-activity-1.9.0-32 C:\Users\chars\.gradle\caches\transforms-3\af45775fa0bec0726bb3163188c76c27\transformed\jetified-activity-1.9.0\res
+com.siridhanya.hub.app-navigation-common-2.7.7-33 C:\Users\chars\.gradle\caches\transforms-3\b0ae77d8838b8f7508014eda5c9584f2\transformed\navigation-common-2.7.7\res
+com.siridhanya.hub.app-appcompat-1.7.0-34 C:\Users\chars\.gradle\caches\transforms-3\b230713cd91f5793ed0b92ffcbd24724\transformed\appcompat-1.7.0\res
+com.siridhanya.hub.app-jetified-lifecycle-livedata-core-ktx-2.8.2-35 C:\Users\chars\.gradle\caches\transforms-3\b553baab126a930203b0366172f04344\transformed\jetified-lifecycle-livedata-core-ktx-2.8.2\res
+com.siridhanya.hub.app-slidingpanelayout-1.2.0-36 C:\Users\chars\.gradle\caches\transforms-3\b63df9e14c60867283fb9b6a21003ba9\transformed\slidingpanelayout-1.2.0\res
+com.siridhanya.hub.app-jetified-activity-ktx-1.9.0-37 C:\Users\chars\.gradle\caches\transforms-3\b8208dc3a665f52a86b985e244bbaec5\transformed\jetified-activity-ktx-1.9.0\res
+com.siridhanya.hub.app-navigation-runtime-2.7.7-38 C:\Users\chars\.gradle\caches\transforms-3\b90746e36c0712e15eb89b4394fff7ba\transformed\navigation-runtime-2.7.7\res
+com.siridhanya.hub.app-jetified-lifecycle-viewmodel-ktx-2.8.2-39 C:\Users\chars\.gradle\caches\transforms-3\b98df3ac7cce80e1eb73ab67e6894413\transformed\jetified-lifecycle-viewmodel-ktx-2.8.2\res
+com.siridhanya.hub.app-coordinatorlayout-1.1.0-40 C:\Users\chars\.gradle\caches\transforms-3\b9b5b536afb489a43b92e2d4d296da72\transformed\coordinatorlayout-1.1.0\res
+com.siridhanya.hub.app-material-1.12.0-41 C:\Users\chars\.gradle\caches\transforms-3\bd9dfff57c65a94b05bbfa271d2c4e12\transformed\material-1.12.0\res
+com.siridhanya.hub.app-navigation-runtime-ktx-2.7.7-42 C:\Users\chars\.gradle\caches\transforms-3\c9b1fafd15e4ddb816a9ee7dc16bd7af\transformed\navigation-runtime-ktx-2.7.7\res
+com.siridhanya.hub.app-jetified-glide-4.16.0-43 C:\Users\chars\.gradle\caches\transforms-3\c9d6886f27614bab26d0967b2a1fb19d\transformed\jetified-glide-4.16.0\res
+com.siridhanya.hub.app-jetified-lifecycle-runtime-ktx-release-44 C:\Users\chars\.gradle\caches\transforms-3\cf985008e3e9898af50abccdc69371ea\transformed\jetified-lifecycle-runtime-ktx-release\res
+com.siridhanya.hub.app-jetified-viewpager2-1.1.0-45 C:\Users\chars\.gradle\caches\transforms-3\daa8caf77e505e3f6257e0c8f9ff84c0\transformed\jetified-viewpager2-1.1.0\res
+com.siridhanya.hub.app-lifecycle-livedata-2.8.2-46 C:\Users\chars\.gradle\caches\transforms-3\dc1f4c93dc5d45e7b078a8e8634be2b0\transformed\lifecycle-livedata-2.8.2\res
+com.siridhanya.hub.app-jetified-emoji2-views-helper-1.3.0-47 C:\Users\chars\.gradle\caches\transforms-3\f32b8324d52a85987618840cf2d480ba\transformed\jetified-emoji2-views-helper-1.3.0\res
+com.siridhanya.hub.app-navigation-common-ktx-2.7.7-48 C:\Users\chars\.gradle\caches\transforms-3\f8c1d20a7af656c49cd0ddd56b826c87\transformed\navigation-common-ktx-2.7.7\res
+com.siridhanya.hub.app-jetified-lifecycle-viewmodel-release-49 C:\Users\chars\.gradle\caches\transforms-3\f9ab6c2b8c60d45fafaa334b8189bd75\transformed\jetified-lifecycle-viewmodel-release\res
+com.siridhanya.hub.app-pngs-50 C:\Users\chars\OneDrive - Cardiff Metropolitan University\Desktop\SiriDhanyaHub\app\build\generated\res\pngs\debug
+com.siridhanya.hub.app-resValues-51 C:\Users\chars\OneDrive - Cardiff Metropolitan University\Desktop\SiriDhanyaHub\app\build\generated\res\resValues\debug
+com.siridhanya.hub.app-packageDebugResources-52 C:\Users\chars\OneDrive - Cardiff Metropolitan University\Desktop\SiriDhanyaHub\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.siridhanya.hub.app-packageDebugResources-53 C:\Users\chars\OneDrive - Cardiff Metropolitan University\Desktop\SiriDhanyaHub\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.siridhanya.hub.app-debug-54 C:\Users\chars\OneDrive - Cardiff Metropolitan University\Desktop\SiriDhanyaHub\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.siridhanya.hub.app-debug-55 C:\Users\chars\OneDrive - Cardiff Metropolitan University\Desktop\SiriDhanyaHub\app\src\debug\res
+com.siridhanya.hub.app-main-56 C:\Users\chars\OneDrive - Cardiff Metropolitan University\Desktop\SiriDhanyaHub\app\src\main\res

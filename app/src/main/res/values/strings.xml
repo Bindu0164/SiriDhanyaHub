@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Siri-Dhanya Hub</string>
+    <string name="app_name_kannada">ಸಿರಿ-ಧಾನ್ಯ ಹಬ್</string>
+    <string name="tagline">Karnataka\'s Millet Value Chain</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_mandi">Mandi</string>
+    <string name="nav_recipes">Recipes</string>
+    <string name="nav_health">Health</string>
+    <string name="nav_buy">Buy</string>
+
+    <!-- Mandi -->
+    <string name="mandi_watch">Mandi Watch</string>
+    <string name="live_prices">Live Millet Prices</string>
+    <string name="per_quintal">per quintal</string>
+
+    <!-- Recipe -->
+    <string name="recipe_lab">Recipe Lab</string>
+    <string name="search_hint">Search recipes by millet type…</string>
+    <string name="save_recipe">Save Recipe</string>
+    <string name="saved">Saved</string>
+
+    <!-- Health -->
+    <string name="health_benefits">Health Benefits</string>
+
+    <!-- Direct Buy -->
+    <string name="direct_buy">Direct Buy</string>
+    <string name="call_fpo">Call FPO</string>
+    <string name="verified">✓ Verified</string>
+
+    <!-- Impact -->
+    <string name="impact_water">Less Water</string>
+    <string name="impact_farmers">Farmers</string>
+    <string name="impact_districts">Districts</string>
+</resources>

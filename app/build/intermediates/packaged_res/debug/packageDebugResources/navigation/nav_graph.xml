@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.siridhanya.hub.ui.home.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_home_to_health"
+            app:destination="@id/healthFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/mandiFragment"
+        android:name="com.siridhanya.hub.ui.mandi.MandiFragment"
+        android:label="Mandi Watch"
+        tools:layout="@layout/fragment_mandi" />
+
+    <fragment
+        android:id="@+id/recipeFragment"
+        android:name="com.siridhanya.hub.ui.recipe.RecipeFragment"
+        android:label="Recipe Lab"
+        tools:layout="@layout/fragment_recipe" />
+
+    <fragment
+        android:id="@+id/healthFragment"
+        android:name="com.siridhanya.hub.ui.health.HealthFragment"
+        android:label="Health Benefits"
+        tools:layout="@layout/fragment_health">
+        <argument
+            android:name="milletId"
+            app:argType="integer"
+            android:defaultValue="-1" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/directBuyFragment"
+        android:name="com.siridhanya.hub.ui.directbuy.DirectBuyFragment"
+        android:label="Direct Buy"
+        tools:layout="@layout/fragment_direct_buy" />
+
+</navigation>
